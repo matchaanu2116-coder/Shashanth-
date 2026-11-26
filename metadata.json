@@ -1,0 +1,6 @@
+{
+  "name": "MarsBot",
+  "description": "Pure-white MarsBot Android app featuring all-in-one AI tools (Chat, Image Generation, Vision Q&A, Writer & Code), Firebase Cloud Messaging completion push notifications, and a configurable marsbot.com WebView.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
